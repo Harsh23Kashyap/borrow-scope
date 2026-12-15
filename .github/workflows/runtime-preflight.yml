@@ -1,0 +1,25 @@
+name: Historical runtime preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull historical image by immutable digest
+        run: docker pull fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d
+      - name: Record image identity
+        run: |
+          mkdir -p results
+          docker image inspect fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d > results/image-identity.json
+      - name: Record availability without benchmark execution
+        run: python3 scripts/runtime_preflight.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-runtime-preflight
+          path: results/
+          if-no-files-found: error
