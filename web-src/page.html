@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Borrow Scope — What did the verifier check?</title>
+    <meta
+      name="description"
+      content="Explore real Flux verifier outcomes, bounded counterexamples and the boundary around trusted Rust code."
+    />
+    <meta name="study-sha256" content="@@HASH@@" />
+    <style id="app-style">
+      @@STYLE@@;
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#case-title">Skip to case explorer</a>
+    <main id="ui-content">
+      <header>
+        <a class="brand" href="#"
+          >Borrow Scope<span>Rust · contracts · execution</span></a
+        >
+        <nav aria-label="Main">
+          <a href="#overview">Explore cases</a
+          ><a href="#review">Review a receipt</a
+          ><button id="theme" aria-label="Switch color theme">
+            Light / dark
+          </button>
+        </nav>
+      </header>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">A study of the Flux artifact</p>
+          <h1>What did the<br />verifier check?</h1>
+          <p class="lead" id="finding">
+            Six accepted changes produced bounded counterexamples. Their
+            computations or trusted implementations had changed; the client
+            contracts did not prove those behaviors correct.
+          </p>
+          <p class="quiet">
+            12 authored cases. Three algorithms. 35,016 saved execution
+            outcomes, independently checked. A study related to Ranjit Jhala’s
+            work.
+          </p>
+          <a class="primary link-button" href="#overview"
+            >Follow an accepted case <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <figure class="boundary">
+          <svg
+            viewBox="0 0 520 300"
+            role="img"
+            aria-label="The verifier checks a client against a contract. A dashed boundary separates that check from the trusted implementation."
+          >
+            <path class="route" d="M36 92H480" />
+            <rect x="24" y="45" width="185" height="95" rx="3" />
+            <text x="44" y="78">CLIENT</text>
+            <text x="44" y="108">obligations</text>
+            <rect
+              x="290"
+              y="45"
+              width="205"
+              height="95"
+              rx="3"
+              class="trusted"
+            />
+            <text x="310" y="78">TRUSTED BODY</text>
+            <text x="310" y="108">assumed contract</text>
+            <path class="divider" d="M255 20V255" />
+            <circle id="proof-dot" cx="36" cy="92" r="8" />
+            <text x="25" y="206">A passing check has a scope.</text>
+            <text x="25" y="232">Execution adds concrete evidence.</text>
+          </svg>
+          <figcaption id="motion-caption">
+            Step through the boundary: client → contract → trusted
+            implementation.
+          </figcaption>
+          <div class="actions">
+            <button id="trace">Trace the boundary</button
+            ><button id="stop" disabled>Stop</button
+            ><button id="step">Next step</button>
+          </div>
+        </figure>
+      </section>
+      <p id="load-status" role="status">Loading checked evidence…</p>
+      <button id="retry" hidden>Retry evidence</button>
+      <section id="overview" hidden>
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">The evidence desk</p>
+            <h2 id="case-title" tabindex="-1">
+              Same client contract.<br />Different evidence.
+            </h2>
+          </div>
+          <p>
+            Choose an algorithm and a change. These are saved verifier and
+            execution results, not a live compiler.
+          </p>
+        </div>
+        <div class="selector" id="families" role="group" aria-label="Algorithm">
+          <button data-family="bsearch">Binary search</button
+          ><button data-family="dotprod">Dot product</button
+          ><button data-family="heapsort">Heapsort</button>
+        </div>
+        <div
+          id="variants"
+          class="selector changes"
+          role="group"
+          aria-label="Source change"
+        ></div>
+        <div class="case-layout">
+          <article class="code-panel">
+            <p class="eyebrow">Source change</p>
+            <h3 id="change-title"></h3>
+            <pre id="patch"></pre>
+            <p id="property"></p>
+            <p class="verdict" id="verdict"></p>
+            <details>
+              <summary>Recorded verifier diagnostics</summary>
+              <pre id="diagnostics"></pre>
+            </details>
+          </article>
+          <article class="execution">
+            <p class="eyebrow">Bounded execution</p>
+            <h3 id="outcome-title"></h3>
+            <div id="distribution" class="distribution" role="img"></div>
+            <div class="legend">
+              <span><i class="good"></i>Correct</span
+              ><span><i class="wrong"></i>Wrong output</span
+              ><span><i class="panic"></i>Panic</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <caption>
+                  All inputs in this selected domain
+                </caption>
+                <thead>
+                  <tr>
+                    <th>Inputs</th>
+                    <th>Correct</th>
+                    <th>Wrong</th>
+                    <th>Panic</th>
+                  </tr>
+                </thead>
+                <tbody id="outcome-row"></tbody>
+              </table>
+            </div>
+            <h4>A concrete input</h4>
+            <pre id="witness"></pre>
+            <p id="case-explanation" class="quiet"></p>
+            <button id="use-receipt">Review this case’s receipt</button>
+          </article>
+        </div>
+        <p class="quiet">
+          Small, fixed integer domains. The same inputs recur across variants.
+          Finite successes are not general proofs; one counterexample
+          establishes only that input’s behavior.
+        </p>
+      </section>
+      <section id="review">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Use the idea</p>
+            <h2>Check the evidence<br />before reusing a result.</h2>
+          </div>
+          <p>
+            Compare the current client and wrapper hashes with a recorded check.
+            The review stays in this browser.
+          </p>
+        </div>
+        <div class="review-grid">
+          <div>
+            <label for="receipt">Version 1 receipt JSON</label
+            ><textarea
+              id="receipt"
+              spellcheck="false"
+              placeholder="Choose a saved case above, then review its receipt."
+            ></textarea>
+            <div class="actions">
+              <button class="primary" id="review-button">Review evidence</button
+              ><button id="clear">Clear</button
+              ><button id="undo" disabled>Undo clear</button>
+            </div>
+            <p role="status" id="review-status"></p>
+          </div>
+          <article>
+            <h3>Your review</h3>
+            <ul id="review-findings">
+              <li>
+                A review checks supplied hashes, status, claim scope and test
+                counts.
+              </li>
+            </ul>
+            <label for="note">Your note</label
+            ><textarea
+              id="note"
+              rows="3"
+              placeholder="What needs checking next?"
+            ></textarea
+            ><button id="export" disabled>Export review memo</button>
+            <p class="quiet">
+              This tool does not authenticate a receipt, run Flux, prove a
+              trusted implementation or turn bounded tests into a general proof.
+              Notes and receipts are not uploaded or persisted.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="study-evidence">
+        <h2>Read the study in depth</h2>
+        <details>
+          <summary>All 12 cases and 15 unmodified benchmark attempts</summary>
+          <div class="table-scroll">
+            <table>
+              <caption>
+                Complete authored-case census
+              </caption>
+              <thead>
+                <tr>
+                  <th>Case</th>
+                  <th>Verifier</th>
+                  <th>Inputs</th>
+                  <th>Correct</th>
+                  <th>Wrong</th>
+                  <th>Panic</th>
+                </tr>
+              </thead>
+              <tbody id="all-cases"></tbody>
+            </table>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <caption>
+                Unmodified released programs; no matched timing comparison
+              </caption>
+              <thead>
+                <tr>
+                  <th>Tool</th>
+                  <th>Program</th>
+                  <th>Outcome</th>
+                </tr>
+              </thead>
+              <tbody id="baselines"></tbody>
+            </table>
+          </div>
+        </details>
+        <details>
+          <summary>
+            Why an accepted case can still have a counterexample
+          </summary>
+          <p>
+            Bounds contracts do not specify a dot product, a successful search
+            or sorted output. Flux also assumes the stated contracts of trusted
+            wrappers. Changing those bodies changes an assumption. The six
+            accepted changes in this authored study illustrate those limits;
+            they do not establish unsoundness or a general detection rate.
+          </p>
+          <p>
+            The ordinary controls are direct process-status handling and bounded
+            execution with independent functional definitions. This application
+            puts their evidence together; it does not claim to outperform those
+            controls.
+          </p>
+        </details>
+        <details>
+          <summary>Protocol, source reading and execution history</summary>
+          <p>
+            The 25-page Flux paper and 49-page technical appendix were read,
+            along with all 11 main figures and the released benchmark/wrapper
+            files. Rendered appendix mathematics and proof mechanization remain
+            unchecked. Historical source and image are pinned. All cases,
+            domains, code and the independent checker were frozen before
+            scientific execution.
+          </p>
+          <p>
+            All 35,016 saved outcomes and 27 verifier receipts pass the original
+            checker locally and in separate cloud validation. The original
+            workflow’s setup and report-write permission failures are retained.
+            The science was not rerun to obtain a green validation status. All
+            106 saved files match local checked evidence.
+          </p>
+          <p>
+            The original timing function also prints a success tick for an
+            authored process that exits 7. A direct return-code check
+            distinguishes it. This does not show that any published benchmark
+            failed. No WaVe run, modern-tool comparison, matched Prusti mutation
+            experiment or historical timing reproduction is claimed.
+          </p>
+          <p>
+            <a href="https://doi.org/10.1145/3591283">Flux paper</a> ·
+            <a
+              href="https://github.com/flux-rs/pldi23-artifact/tree/9cc75d27121f8adecddebe7fd2410e63f845424d"
+              >Historical artifact</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/borrow-scope/blob/main/FINDINGS.md"
+              >Findings and complete evidence</a
+            >
+          </p>
+        </details>
+      </section>
+      <footer>
+        <span>Borrow Scope · Harsh Kashyap</span
+        ><a href="https://github.com/Harsh23Kashyap/borrow-scope"
+          >Code and reproduction</a
+        >
+      </footer>
+    </main>
+    @@EDITOR@@
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

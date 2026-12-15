@@ -1,0 +1,39 @@
+name: Validate and publish Borrow Scope
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check saved science and the public projection
+        run: python3 verify_web.py
+      - name: Build the committed presentation
+        run: |
+          cp site/index.html /tmp/committed-index.html
+          python3 build_page.py
+          cmp site/index.html /tmp/committed-index.html
+      - name: Package only the explicit runtime allowlist
+        run: python3 package_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public-site
+      - uses: actions/deploy-pages@v4
+        id: deployment
