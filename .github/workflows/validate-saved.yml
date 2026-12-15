@@ -1,0 +1,23 @@
+name: Validate saved frozen study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the original completed science artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 49625457561 -n first-frozen-study -D saved
+      - name: Verify every saved outcome without rerunning science
+        run: python3 scripts/verify_results.py saved INPUT_FREEZE.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-first-frozen-study
+          path: saved/
+          if-no-files-found: error

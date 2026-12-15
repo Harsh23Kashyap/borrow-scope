@@ -1,0 +1,9 @@
+{
+  "first_completed_science_run": 49625457561,
+  "state": "All51processes terminal;27verifier attempts and35,016runtime outcomes pass unmodified independent checker locally.",
+  "cloud_failure": "Checker reached report.write_text after all assertions passed, but output directory was container-root-owned. Raw artifact uploaded successfully.",
+  "repair": "Validate the saved artifact in a new runner-owned directory, without reexecuting the experiment.",
+  "science_or_oracle_changes": false,
+  "local_validation": "All35016 saved outcomes independently checked;27process receipts checked.",
+  "original_failure_preserved": "evidence/validation-report-write-failure-49625457561.log"
+}

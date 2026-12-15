@@ -1,0 +1,15 @@
+study	Independently check every saved outcome	﻿2026-12-15T19:23:51.7749027Z ##[group]Run python3 scripts/verify_results.py "$RUNNER_TEMP/borrow-scope-study/output" INPUT_FREEZE.json
+study	Independently check every saved outcome	2026-12-15T19:23:51.7749635Z ^[[36;1mpython3 scripts/verify_results.py "$RUNNER_TEMP/borrow-scope-study/output" INPUT_FREEZE.json^[[0m
+study	Independently check every saved outcome	2026-12-15T19:23:51.7786523Z shell: /usr/bin/bash -e {0}
+study	Independently check every saved outcome	2026-12-15T19:23:51.7786739Z ##[endgroup]
+study	Independently check every saved outcome	2026-12-15T19:23:52.4950838Z Traceback (most recent call last):
+study	Independently check every saved outcome	2026-12-15T19:23:52.4951346Z   File "/home/runner/work/borrow-scope/borrow-scope/scripts/verify_results.py", line 74, in <module>
+study	Independently check every saved outcome	2026-12-15T19:23:52.4951782Z     target.write_text(json.dumps(report,indent=2)+"\n")
+study	Independently check every saved outcome	2026-12-15T19:23:52.4952100Z   File "/usr/lib/python3.12/pathlib.py", line 1049, in write_text
+study	Independently check every saved outcome	2026-12-15T19:23:52.4954980Z     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+study	Independently check every saved outcome	2026-12-15T19:23:52.4955383Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+study	Independently check every saved outcome	2026-12-15T19:23:52.4955699Z   File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+study	Independently check every saved outcome	2026-12-15T19:23:52.4960815Z     return io.open(self, mode, buffering, encoding, errors, newline)
+study	Independently check every saved outcome	2026-12-15T19:23:52.4961322Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+study	Independently check every saved outcome	2026-12-15T19:23:52.4962079Z PermissionError: [Errno 13] Permission denied: '/home/runner/work/_temp/borrow-scope-study/output/independent-validation.json'
+study	Independently check every saved outcome	2026-12-15T19:23:52.5103031Z ##[error]Process completed with exit code 1.
