@@ -1,0 +1,58 @@
+{
+  "title": "Checked clients, trusted bodies, and bounded counterexamples",
+  "source_revision": "9cc75d27121f8adecddebe7fd2410e63f845424d",
+  "image": "fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d",
+  "frozen_before_scientific_execution": true,
+  "preflight_only_prior_run": "49622104281",
+  "baseline_verifier_attempts": 15,
+  "authored_cases": 12,
+  "authored_verifier_attempts": 12,
+  "bounded_outcomes": 35016,
+  "baseline_programs": [
+    "bsearch",
+    "dotprod",
+    "fft",
+    "heapsort",
+    "simplex",
+    "kmeans",
+    "kmp"
+  ],
+  "extra_flux_baseline": "lib/rmat",
+  "selected_families": [
+    "bsearch",
+    "dotprod",
+    "heapsort"
+  ],
+  "variants": [
+    "original",
+    "client_bounds",
+    "client_computation",
+    "trusted_body"
+  ],
+  "selection_reason": "Selected before outcomes for independently executable integer specifications and simple exact single-site edits; not a random sample or a general defect prevalence estimate.",
+  "verifier_timeout_seconds": 300,
+  "compile_timeout_seconds": 120,
+  "bounded_runtime_timeout_seconds": 120,
+  "runtime_compiler": "rustc +nightly-2023-03-11 --edition=2021 -C overflow-checks=on",
+  "runtime_domains": {
+    "bsearch": "All nondecreasing arrays over {-1,0,1}, length0..5, keys-2..2:280",
+    "dotprod": "All equal-length array pairs over {-1,0,1}, length0..4:7381",
+    "heapsort": "All arrays over {-1,0,1}, length0..6:1093"
+  },
+  "strong_controls": [
+    "Unmodified source benchmarks",
+    "Direct process exit status and preserved diagnostics",
+    "Independent Python functional oracle on every saved Rust outcome"
+  ],
+  "primary_question": "Which observed behaviors lie inside or outside the checked contract and its trusted assumptions?",
+  "analysis": "Descriptive complete authored census; no p-values, confidence intervals or general detection improvement. Preserve each nonzero, timeout and compile failure. No verifier acceptance is functional correctness without an appropriate contract.",
+  "not_executed": [
+    "WaVe",
+    "Modern Flux",
+    "Paired mutation comparison against Prusti",
+    "Historical timing reproduction",
+    "Proof mechanization"
+  ],
+  "amendment_policy": "Do not tune cases after outcomes. Preserve first run and failures. Any implementation repair gets a separate commit and run; report its relation to the freeze.",
+  "public_data": "Only own scripts, input hashes and public benchmark output. No paper PDFs, personal data or private project Git history."
+}

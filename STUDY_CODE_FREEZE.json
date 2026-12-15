@@ -1,0 +1,11 @@
+{
+  "files": {
+    "scripts/study.py": "e0c6a33d9ac1b04699b63f429b0c19e5655a7cfe7de7a26464c6708a199a0030",
+    "scripts/verify_results.py": "e3750ac82577ace58684e6c3b55e3c88bc866820ef29fe618f92a061c7b15b16",
+    "PROTOCOL.json": "bcf3707b8b5170985926ca333fe9fe93c28de55309f8e246ee340a79cc0dbf94",
+    "PROTOCOL.md": "7a1cef9e52b3abbeeb10ba42451cc1c8e9b69d063fd1f2bc04b47c17e09ebd64",
+    "INPUT_FREEZE.json": "2994c4004fdff06e166259c464a08cb7b2d541ccbd8d97674dcea8a35166a64b",
+    ".github/workflows/study.yml": "8a9e5a4306dfb45bf1f15ac430c61d2c80c1d064126485885f6c2e8dda067da4"
+  },
+  "purpose": "Prospective code, oracle, protocol and exact verifier inputs; no scientific outcome observed."
+}
