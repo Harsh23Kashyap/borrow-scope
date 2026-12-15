@@ -1,0 +1,11 @@
+{
+  "science_run": 49625457561,
+  "validation_run": 49627186194,
+  "validation_state": "success",
+  "original_experiment_reexecuted": false,
+  "all_original_saved_bodies_match": true,
+  "compared_files": 106,
+  "saved_outcomes_checked": 35016,
+  "verifier_receipts_checked": 27,
+  "local_and_cloud_validation_report_bytes_equal": true
+}

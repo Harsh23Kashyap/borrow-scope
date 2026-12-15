@@ -1,0 +1,8 @@
+error[FLUX]: precondition might not hold
+  --> case.rs:42:17
+   |
+42 |             if *vec.get(vec.len()) < *vec.get(child) {
+   |                 ^^^^^^^^^^^^^^^^^^
+
+error: aborting due to previous error
+

@@ -1,0 +1,8 @@
+error[FLUX]: precondition might not hold
+  --> case.rs:21:23
+   |
+21 |         let current = items.get(size);
+   |                       ^^^^^^^^^^^^^^^
+
+error: aborting due to previous error
+

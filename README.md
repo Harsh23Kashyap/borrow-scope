@@ -4,7 +4,11 @@ A work in progress on the boundary between checked Rust clients and trusted libr
 
 ## Current state
 
-The main paper and 49-page technical appendix have been read. The pinned historical runtime passed all eight availability checks in [run49622104281](https://github.com/Harsh23Kashyap/borrow-scope/actions/runs/49622104281). A study is frozen at33dd7c0 and is executing in [run49625457561](https://github.com/Harsh23Kashyap/borrow-scope/actions/runs/49625457561). **No completed benchmark results, improvement claim or live website is available yet.** Availability establishes tool availability only. The first study attempt stopped before any verifier ran; its log and the workflow-only ownership repair are retained in AMENDMENT_1.json.
+The main paper and 49-page technical appendix have been read. The first frozen study is complete. All 15 unmodified benchmark attempts returned zero. Flux rejected three authored invalid client indices; six accepted computation or trusted-body changes each produced bounded counterexamples. The exact independent checker validates **all 35,016 saved outcomes and 27 verifier receipts**, locally and in [cloud validation49627186194](https://github.com/Harsh23Kashyap/borrow-scope/actions/runs/49627186194).
+
+Read [the findings and limits](FINDINGS.md), [frozen protocol](PROTOCOL.md) and [complete saved evidence](results/first-study). These are authored, dependent cases on three algorithms. They distinguish a checked contract from intended computation and trusted implementation assumptions; they do not establish general verifier superiority or unsoundness. The interactive website is still being built.
+
+The original science run49625457561 completed and uploaded its artifact, then failed while saving the validation report into a container-owned directory. A separate workflow checked that saved artifact successfully without repeating science. All 106 saved files match local evidence byte for byte. Both the earlier setup failure and report-write failure remain preserved in the amendment records.
 
 The historical artifact source is pinned to [`9cc75d27121f8adecddebe7fd2410e63f845424d`](https://github.com/flux-rs/pldi23-artifact/tree/9cc75d27121f8adecddebe7fd2410e63f845424d). Its public linux/amd64 image is pinned by digest in the workflow. The image is third-party executable software; the workflow runs version/availability commands in a restricted disposable container without a mounted checkout, host credentials or network access. Pulling the public image still requires registry network access on the runner.
 

@@ -1,0 +1,33 @@
+{
+  "protocol_sha256": "9ffdd22666986a68eba709a56a528917bd94525bec33f74eb9441c81882ff2a6",
+  "source_sha256": "99cc47cb2f69570f16155763dcc07ffb6b568b7a88e44cb43212020775aed12a",
+  "fixtures": [
+    {
+      "fixture": "exit0",
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-c",
+        "raise SystemExit(0)"
+      ],
+      "original_returned_seconds": 0.03,
+      "original_stdout": "  exit0 \u2713\n",
+      "original_printed_success_tick": true,
+      "direct_exit_code": 0
+    },
+    {
+      "fixture": "exit7",
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-c",
+        "raise SystemExit(7)"
+      ],
+      "original_returned_seconds": 0.03,
+      "original_stdout": "  exit7 \u2713\n",
+      "original_printed_success_tick": true,
+      "direct_exit_code": 7
+    }
+  ],
+  "all_source_functions_unmodified": true,
+  "actual_verifier_or_published_benchmark_executed": false,
+  "no_general_detector_or_timing_claim": true
+}

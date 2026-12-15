@@ -1,0 +1,8 @@
+{
+  "terminal": true,
+  "source_head": "9cc75d27121f8adecddebe7fd2410e63f845424d",
+  "expected_verifier_attempts": 27,
+  "recorded_processes": 51,
+  "waVe_executed": false,
+  "not_a_paper_timing_replication": true
+}

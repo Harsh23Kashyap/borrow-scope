@@ -5,5 +5,8 @@
   "repair": "Validate the saved artifact in a new runner-owned directory, without reexecuting the experiment.",
   "science_or_oracle_changes": false,
   "local_validation": "All35016 saved outcomes independently checked;27process receipts checked.",
-  "original_failure_preserved": "evidence/validation-report-write-failure-49625457561.log"
+  "original_failure_preserved": "evidence/validation-report-write-failure-49625457561.log",
+  "saved_validation_run": 49627186194,
+  "saved_validation_result": "success_all35016outcomes_27receipts",
+  "future_workflow_repair": "Return ownership of only completed output directory to runner before independent report write. No scientific code/input/oracle changes."
 }

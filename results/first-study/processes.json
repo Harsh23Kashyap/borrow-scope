@@ -1,0 +1,745 @@
+[
+  {
+    "id": "baseline--flux--bsearch",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/bsearch.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.147319,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--flux--dotprod",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/dotprod.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.090924,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--flux--fft",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/fft.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.740423,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--flux--heapsort",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/heapsort.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.192663,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--flux--simplex",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/simplex.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.520186,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--flux--kmeans",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/kmeans.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.478622,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--flux--kmp",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/kmp.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.512265,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--flux--lib_rmat",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/flux/lib/rmat.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.186564,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "baseline--prusti--bsearch",
+    "argv": [
+      "prusti-rustc",
+      "-Pcheck_overflows=false",
+      "-Coverflow-checks=off",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/prusti/bsearch.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 4.744163,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "adda124e21604ff716f3be50c1b7b2c8748b5b2e699be07f9f52237319c86e7e"
+  },
+  {
+    "id": "baseline--prusti--dotprod",
+    "argv": [
+      "prusti-rustc",
+      "-Pcheck_overflows=false",
+      "-Coverflow-checks=off",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/prusti/dotprod.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 4.320599,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "adda124e21604ff716f3be50c1b7b2c8748b5b2e699be07f9f52237319c86e7e"
+  },
+  {
+    "id": "baseline--prusti--fft",
+    "argv": [
+      "prusti-rustc",
+      "-Pcheck_overflows=false",
+      "-Coverflow-checks=off",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/prusti/fft.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 165.993718,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "2a263895e4b1b1157485970add50dee773494d0e841edbcb9e63cbf544f7d920"
+  },
+  {
+    "id": "baseline--prusti--heapsort",
+    "argv": [
+      "prusti-rustc",
+      "-Pcheck_overflows=false",
+      "-Coverflow-checks=off",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/prusti/heapsort.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 7.713513,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "3b007cedc5e7ab1de5640c6be34959ab06421a89762df2237a99c50a3213eb18"
+  },
+  {
+    "id": "baseline--prusti--simplex",
+    "argv": [
+      "prusti-rustc",
+      "-Pcheck_overflows=false",
+      "-Coverflow-checks=off",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/prusti/simplex.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 12.877683,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e675e9e449942ce799de5814d54819f3bb3dd59c16bfc91f88d09c9cef9e297b"
+  },
+  {
+    "id": "baseline--prusti--kmeans",
+    "argv": [
+      "prusti-rustc",
+      "-Pcheck_overflows=false",
+      "-Coverflow-checks=off",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/prusti/kmeans.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 11.760611,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "a47e41d7e2be2b903cc31c9457e1a87f0180c3c6e437180d3f63bf93d025fb62"
+  },
+  {
+    "id": "baseline--prusti--kmp",
+    "argv": [
+      "prusti-rustc",
+      "-Pcheck_overflows=false",
+      "-Coverflow-checks=off",
+      "--crate-type=lib",
+      "/study/upstream/src/benchmarks/prusti/kmp.rs",
+      "--out-dir",
+      "/study/cases"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 8.53592,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "add2b79f16edc24e4b5770251adbf9ae80035bc76153aa74416b1afde1aebfc7"
+  },
+  {
+    "id": "bsearch--original--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.135808,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--original--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.188814,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--original--execute",
+    "argv": [
+      "/study/cases/bsearch--original/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.001376,
+    "stdout_sha256": "da72650a68033d2b4af08d9f777e3efadd1b1dd085c86029ce81ddbbfb62aab7",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--client_bounds--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 1,
+    "timed_out": false,
+    "seconds": 0.134554,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "d99550d2bbb6de75ee51b42d6ffbc159184666bebd58b28205d7a6493e1db213"
+  },
+  {
+    "id": "bsearch--client_bounds--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.185378,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--client_bounds--execute",
+    "argv": [
+      "/study/cases/bsearch--client_bounds/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.002654,
+    "stdout_sha256": "06b8e60ef9e1deb1d254c2ba352b3b8a7dd00c51a7dae8e86ed0700937c78ca3",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--client_computation--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.133998,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--client_computation--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.184094,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--client_computation--execute",
+    "argv": [
+      "/study/cases/bsearch--client_computation/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.001402,
+    "stdout_sha256": "aa2f1c7e1821c65fde82eb8701d520a7034759ff1f128edb9f7e2f2af4778234",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--trusted_body--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.134272,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--trusted_body--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.18292,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "bsearch--trusted_body--execute",
+    "argv": [
+      "/study/cases/bsearch--trusted_body/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.001862,
+    "stdout_sha256": "0318f3b4dcf89cec8f8fee56050ef4c07ee7aa614ae6d1e8bb821274dc44b3c0",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--original--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.09999,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--original--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.183171,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--original--execute",
+    "argv": [
+      "/study/cases/dotprod--original/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.010476,
+    "stdout_sha256": "ce09e471d67fdeda35174c7edc61115eab2de827ba9a04019b108c34e4dcf7c9",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--client_bounds--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 1,
+    "timed_out": false,
+    "seconds": 0.09976,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "4f6d4e48909c20673b1fce4b66f9cb2c8110fa58225ab0d62e166ead884e0ec3"
+  },
+  {
+    "id": "dotprod--client_bounds--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.180444,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--client_bounds--execute",
+    "argv": [
+      "/study/cases/dotprod--client_bounds/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.044828,
+    "stdout_sha256": "5ae827c96f62da9c92402184908275945e7c10564cc104f5a8f7f755004df4ec",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--client_computation--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.090109,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--client_computation--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.182254,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--client_computation--execute",
+    "argv": [
+      "/study/cases/dotprod--client_computation/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.010261,
+    "stdout_sha256": "b39443b4c732087c8d73a6111b127ccd6d2a3b5182f1eb7b3685a267407b4f93",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--trusted_body--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.090274,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--trusted_body--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.181571,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "dotprod--trusted_body--execute",
+    "argv": [
+      "/study/cases/dotprod--trusted_body/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.045554,
+    "stdout_sha256": "5ae827c96f62da9c92402184908275945e7c10564cc104f5a8f7f755004df4ec",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--original--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.201172,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--original--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.185468,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--original--execute",
+    "argv": [
+      "/study/cases/heapsort--original/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.003239,
+    "stdout_sha256": "ce8afe518877f6afbeffe5afdc87456db26f1180893375c57cce844228442ee4",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--client_bounds--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 1,
+    "timed_out": false,
+    "seconds": 0.191336,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e0f5c73ddfb5d860e390d5621c53fbb46c150e6b72173df74e69337f557be47c"
+  },
+  {
+    "id": "heapsort--client_bounds--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.185498,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--client_bounds--execute",
+    "argv": [
+      "/study/cases/heapsort--client_bounds/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.007521,
+    "stdout_sha256": "1cebc39f9ce55bd0b22bf0a3ee43cc5c673d82e6eb52fb9bf0b49b1e393200ef",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--client_computation--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.190286,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--client_computation--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.186409,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--client_computation--execute",
+    "argv": [
+      "/study/cases/heapsort--client_computation/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.003197,
+    "stdout_sha256": "b425f31aeea72c3682d88e88d3a81674205ff3e2b0d037e395ac14679f1668ce",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--trusted_body--verify",
+    "argv": [
+      "rustc-flux",
+      "--crate-type=lib",
+      "case.rs"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.201254,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--trusted_body--compile",
+    "argv": [
+      "rustc",
+      "+nightly-2023-03-11",
+      "--edition=2021",
+      "-C",
+      "overflow-checks=on",
+      "runtime.rs",
+      "-o",
+      "runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.189319,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "id": "heapsort--trusted_body--execute",
+    "argv": [
+      "/study/cases/heapsort--trusted_body/runtime"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 0.00751,
+    "stdout_sha256": "1cebc39f9ce55bd0b22bf0a3ee43cc5c673d82e6eb52fb9bf0b49b1e393200ef",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

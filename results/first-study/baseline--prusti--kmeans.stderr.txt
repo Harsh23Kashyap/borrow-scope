@@ -1,0 +1,71 @@
+  __          __        __  ___             
+ |__)  _\/_  |__) |  | /__`  |   ____\/_  | 
+ |      /\   |  \ \__/ .__/  |       /\   | 
+
+Prusti version: commit  <unknown>, built on 2023-04-04 18:47:05 UTC
+warning: associated function is never used: `new`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:12:12
+   |
+12 |     pub fn new() -> Self {
+   |            ^^^
+   |
+   = note: `#[warn(dead_code)]` on by default
+
+warning: associated function is never used: `lookup`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:25:12
+   |
+25 |     pub fn lookup(&self, i: usize) -> T {
+   |            ^^^^^^
+
+warning: associated function is never used: `get`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:32:12
+   |
+32 |     pub fn get(&self, i: usize) -> &T {
+   |            ^^^
+
+warning: associated function is never used: `store`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:39:12
+   |
+39 |     pub fn store(&mut self, index: usize, value: T) {
+   |            ^^^^^
+
+warning: associated function is never used: `index_mut`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:47:12
+   |
+47 |     pub fn index_mut(&mut self, index: usize) -> &mut T {
+   |            ^^^^^^^^^
+
+warning: associated function is never used: `push`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:53:12
+   |
+53 |     pub fn push(&mut self, value: T) {
+   |            ^^^^
+
+warning: associated function is never used: `from_elem_n`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:59:12
+   |
+59 |     pub fn from_elem_n(elem: T, n: usize) -> VecWrapper<T>
+   |            ^^^^^^^^^^^
+
+warning: associated function is never used: `is_empty`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:72:12
+   |
+72 |     pub fn is_empty(&self) -> bool {
+   |            ^^^^^^^^
+
+warning: associated function is never used: `pop`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:79:12
+   |
+79 |     pub fn pop(&mut self) -> T {
+   |            ^^^
+
+warning: associated function is never used: `swap`
+  --> /study/upstream/src/benchmarks/prusti/lib/vecwrapper.rs:87:12
+   |
+87 |     pub fn swap(&mut self, index_a: usize, index_b: usize) {
+   |            ^^^^
+
+Verification of 38 items...
+Successful verification of 38 items
+warning: 10 warnings emitted
+

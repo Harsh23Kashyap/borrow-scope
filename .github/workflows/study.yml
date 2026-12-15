@@ -27,6 +27,8 @@ jobs:
       - name: Execute frozen study without container networking or host credentials
         run: |
           docker run --rm --network none --cap-drop ALL --security-opt no-new-privileges --cpus 2 --memory 6g --mount "type=bind,source=$RUNNER_TEMP/borrow-scope-study,target=/study" fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d python3 /study/study.py /study/upstream /study/cases /study/output --prepared
+      - name: Return output ownership to the runner
+        run: sudo chown -R "$(id -u):$(id -g)" "$RUNNER_TEMP/borrow-scope-study/output"
       - name: Independently check every saved outcome
         run: python3 scripts/verify_results.py "$RUNNER_TEMP/borrow-scope-study/output" INPUT_FREEZE.json
       - uses: actions/upload-artifact@v4

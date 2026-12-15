@@ -1,0 +1,7 @@
+  __          __        __  ___             
+ |__)  _\/_  |__) |  | /__`  |   ____\/_  | 
+ |      /\   |  \ \__/ .__/  |       /\   | 
+
+Prusti version: commit  <unknown>, built on 2023-04-04 18:47:05 UTC
+Verification of 17 items...
+Successful verification of 17 items

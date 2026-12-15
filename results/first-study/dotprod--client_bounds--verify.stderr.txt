@@ -1,0 +1,8 @@
+error[FLUX]: precondition might not hold
+  --> case.rs:15:19
+   |
+15 |         let x1 = *v1.get(n);
+   |                   ^^^^^^^^^
+
+error: aborting due to previous error
+

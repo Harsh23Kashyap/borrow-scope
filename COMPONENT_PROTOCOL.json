@@ -1,0 +1,21 @@
+{
+  "component": "Original table1.py timing status handling",
+  "source_pin": "9cc75d27121f8adecddebe7fd2410e63f845424d",
+  "source_sha256": "99cc47cb2f69570f16155763dcc07ffb6b568b7a88e44cb43212020775aed12a",
+  "frozen_before_probe": true,
+  "extraction": "Exactly the reviewed mean and timeit FunctionDef nodes, without module imports or main execution.",
+  "fixtures": [
+    {
+      "name": "exit0",
+      "child_exit_code": 0
+    },
+    {
+      "name": "exit7",
+      "child_exit_code": 7
+    }
+  ],
+  "repeat": 1,
+  "strong_control": "Direct subprocess return code for the same authored command.",
+  "question": "Does the original harness print a success tick for the deliberately failing process?",
+  "limits": "Authored process fixtures only; no claim that any published benchmark failed, no verifier execution and no timing speedup."
+}
