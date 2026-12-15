@@ -22,6 +22,8 @@ jobs:
           cmp INPUT_FREEZE.json "$RUNNER_TEMP/borrow-scope-study/cases/input-manifest.json"
       - name: Pull immutable historical image
         run: docker pull fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d
+      - name: Assign only the disposable staging directory to container root
+        run: sudo chown -R 0:0 "$RUNNER_TEMP/borrow-scope-study"
       - name: Execute frozen study without container networking or host credentials
         run: |
           docker run --rm --network none --cap-drop ALL --security-opt no-new-privileges --cpus 2 --memory 6g --mount "type=bind,source=$RUNNER_TEMP/borrow-scope-study,target=/study" fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d python3 /study/study.py /study/upstream /study/cases /study/output --prepared

@@ -1,0 +1,25 @@
+study	Execute frozen study without container networking or host credentials	﻿2026-12-15T19:12:10.4638369Z ##[group]Run docker run --rm --network none --cap-drop ALL --security-opt no-new-privileges --cpus 2 --memory 6g --mount "type=bind,source=$RUNNER_TEMP/borrow-scope-study,target=/study" fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d python3 /study/study.py /study/upstream /study/cases /study/output --prepared
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:10.4640240Z ^[[36;1mdocker run --rm --network none --cap-drop ALL --security-opt no-new-privileges --cpus 2 --memory 6g --mount "type=bind,source=$RUNNER_TEMP/borrow-scope-study,target=/study" fluxrs/pldi23-artifact@sha256:8c95b75a437daa72ad1dc3c4d1a5c6b1a80ec7eae73e306f473b0a84a5c9cb9d python3 /study/study.py /study/upstream /study/cases /study/output --prepared^[[0m
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:10.4699240Z shell: /usr/bin/bash -e {0}
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:10.4699575Z ##[endgroup]
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2004517Z Traceback (most recent call last):
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2005667Z   File "/study/study.py", line 197, in <module>
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2006297Z     run_study(args.source.resolve(),args.work.resolve(),args.output.resolve(),args.prepared)
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2006889Z   File "/study/study.py", line 157, in run_study
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2007217Z     output.mkdir(parents=True, exist_ok=False)
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2007553Z   File "/usr/lib/python3.10/pathlib.py", line 1175, in mkdir
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2007867Z     self._accessor.mkdir(self, mode)
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2008179Z PermissionError: [Errno 13] Permission denied: '/study/output'
+study	Execute frozen study without container networking or host credentials	2026-12-15T19:12:21.2335681Z ##[error]Process completed with exit code 1.
+study	Run actions/upload-artifact@v4	﻿2026-12-15T19:12:21.2428010Z ##[group]Run actions/upload-artifact@v4
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2428299Z with:
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2428524Z   name: first-frozen-study
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2428804Z   path: /home/runner/work/_temp/borrow-scope-study/output/
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2429141Z   if-no-files-found: error
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2429378Z   compression-level: 6
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2429606Z   overwrite: false
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2429952Z   include-hidden-files: false
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.2430177Z ##[endgroup]
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.3658517Z (node:2292) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.3659137Z (Use `node --trace-deprecation ...` to show where the warning was created)
+study	Run actions/upload-artifact@v4	2026-12-15T19:12:21.3681302Z ##[error]No files were found with the provided path: /home/runner/work/_temp/borrow-scope-study/output/. No artifacts will be uploaded.

@@ -1,0 +1,10 @@
+{
+  "failed_first_run": 49623941820,
+  "frozen_head": "33dd7c0",
+  "failure": "PermissionError creating /study/output before verifier execution; no output artifact existed.",
+  "repair": "Assign only isolated runner-temporary study staging directory to UID0/GID0 before running restricted root container. Keep cap-drop ALL, no-new-privileges, disabled container networking and no host credentials.",
+  "scientific_inputs_changed": false,
+  "runner_oracle_protocol_changed": false,
+  "changed_workflow_sha256": "68f0dfe74d5a8ad9530099fc10cc4fdca78ece7645e54a419f3be9729d240270",
+  "first_failure_log": "evidence/first-attempt-49623941820.log"
+}
